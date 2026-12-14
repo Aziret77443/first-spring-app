@@ -35,12 +35,12 @@ This project is a simple web application developed using Spring Boot as part of 
 
 ### Screenshots
 
-Screenshots of the running application will be provided here.
+### Screenshots
 
-### Project Status
+#### 1. Hello Vistula
 
-Completed and tested successfully.
+![Hello Vistula](hello.vistula.png)
 
-### University
+#### 2. Greeting Page
 
-Vistula University, Warsaw, Poland.
+![Greeting Page](greeting-page.png)
